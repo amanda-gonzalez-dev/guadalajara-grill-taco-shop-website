@@ -1,0 +1,591 @@
+body {
+    background-color: #f7e5d5;
+}
+
+p {
+    font-size: 1rem;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Nav */
+.navbar {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.navbar-nav .nav-link {
+    color: #FFFFFF;
+    padding: 8px;
+    
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: #1a1a1a;
+    border-radius: 16px;
+}
+
+.navbar-nav .nav-link.active {
+    color: #FFFFFF;
+    font-weight:700;
+}
+
+.sticky-nav {
+    background-color: #000000;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.nav-title {
+    color: #FFFFFF;
+    font-size: 1rem;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.navbar-brand img {
+    max-height: 50px;
+    width: auto;    
+}
+
+
+/* Hero */
+#hero {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    margin-bottom: 60px;
+    overflow: hidden;
+}
+
+.hero-img-wrapper {
+    width: 100%;
+    height: 100%;
+}
+
+.hero-img-wrapper img {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    z-index: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 2;
+}
+
+.hero-logo {
+    width: 256px;
+    height: auto;
+    margin-bottom: 24px;
+    display: inline-block;
+}
+
+.hero-content {
+    position: absolute;
+    text-align: center;
+    color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    max-width: 800px;
+    width: 90%;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+
+/* Main Content */
+.container-fluid h1 {
+    font-size: 2rem;
+    margin-top: 56px;
+    margin-bottom: 32px;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.container-fluid h2 {
+    font-size: 1.4rem;
+    margin-top: 56px;
+    margin-bottom: 32px;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.categories li {
+    list-style: none;
+}
+
+.categories a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.categories a:hover {
+    text-decoration: underline;
+}
+
+#popular-menu-items h2, #business-hours-and-location h4 {
+    font-size: 1.7rem;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    margin-top: 32px;
+    margin-left: 56px;
+}
+
+#popular-menu-items h3, .container-fluid h3 {
+    font-size: 1.4rem;
+}
+
+#business-hours-and-location h4 {
+    margin-top: 80px;
+}
+
+.popular-menu-container {
+    max-width: 1356px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 3rem;
+}
+
+.popular-menu-container .card {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#business-hours-and-location {
+    margin-bottom: 40px;
+}
+
+#business-hours-and-location .container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    margin: 40px auto 88px auto;
+    max-width: 800px;
+    gap: 64px;
+    background-color: #f5dac1;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.business-hours, .business-location {
+    text-align: center;
+    padding: 24px;
+}
+
+
+.business-hours li {
+    list-style-type: none;
+    text-decoration: none;
+    padding: 8px;
+}
+
+.business-location p {
+    margin-top: 116px;
+}
+
+.restaurant-story {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.restaurant-story h1 {
+    font-size: 2.5rem;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    margin-left: 32px;
+    margin-top: 108px;
+    margin-bottom: 88px;
+}
+
+.restaurant-story h2 {
+    font-size: 2rem;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    margin-left: 32px;
+}
+
+.restaurant-story p {
+    font-size: 1rem;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    margin-left: 32px;
+}
+
+.what-makes-us-special {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color:#f5dac1;
+    margin-top: 48px;
+    margin-bottom: 32px;
+}
+
+.what-makes-us-special h3 {
+    font-size: 1.7rem;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    margin-top: 48px;
+    margin-bottom: 32px;
+}
+
+.what-makes-us-special .content-wrapper img {
+    margin: 8px;
+}
+
+#tradition {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    position: relative;
+    line-height: 2.5;
+    margin-top: 108px;
+    margin-bottom: 188px;
+}
+
+#tradition h4, #tradition p {
+   position: absolute;
+   color:#ffffff;
+   text-shadow: 2px 2px 8px rgba(0,0,0,0.85);
+   z-index: 3;
+}
+
+#tradition h4 {
+    font-size: 2rem;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    margin-top: 48px;
+    margin-bottom: 32px;
+    margin-left: 32px;
+    top: 10%;
+}
+
+#tradition p {
+    font-size: 1rem;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    margin-left: 32px;
+    top: 30%;
+}
+
+#tradition img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 400px;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    object-position: center center;
+    border-top: 3px solid black;
+     border-bottom: 3px solid black;
+}
+
+.location-grid {
+    position: relative;
+    width: 100%;
+}
+
+.about-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.2);
+    z-index: 2;
+    max-height: 400px;
+}
+
+.location-grid .container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 108px;
+    margin-bottom: 108px;
+}
+
+.location-grid h5 {
+    font-size: 2rem;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    margin-top: 48px;
+    margin-bottom: 32px;
+    margin-left: 32px;
+}
+
+.view-hours {
+    display: block;
+    max-width: fit-content;
+    margin: auto;
+    margin-bottom: 108px;
+}
+
+.business-hours-and-contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 32px;
+    align-items: center;
+    text-align: center;
+}
+
+.business-hours-and-contact h1 {
+    font-size: 2.4rem;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    margin-top: 156px;
+    margin-bottom: 32px;
+    margin-left: 32px;
+}
+
+.business-hours-and-contact .hours li {
+    list-style: none;
+    padding: 8px;
+}
+
+.location-map, #socials {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.location-map {
+    background-color:#f5dac1;
+    margin-bottom: 8px;
+}
+
+.location-map h2, #socials h3 {
+    font-size: 2rem;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    margin-top: 88px;
+    margin-bottom: 54px;
+    margin-left: 32px;
+    text-align: center;
+    align-items: center;
+}
+
+.business-location p {
+    font-size: 1rem;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    margin: 8px;
+    align-items: center;
+}
+
+
+/* Footer */
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: #000000;
+    padding: 32px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 32px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+    margin: 0 0 15px 0;
+}
+
+.footer li {
+    list-style: none;
+}
+
+.footer p {
+    text-align: center;
+    color: white;
+    padding: 16px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+.hero-button {
+    border-radius: 40px;
+}
+
+.hero-button:hover {
+    box-shadow: 0px 0px 25px rgb(255, 255, 255);
+}
+
+.hero-button, .btn-secondary {
+    transition: transform 0.3s ease-in-out !important;
+}
+
+.hero-button:hover, .btn-secondary:hover {
+    transform: scale(1.1);
+}
+
+.btn-secondary, .btn-secondary:hover {
+    background-color:#526c37; 
+    color: white;
+}
+
+.view-full-menu a:hover {
+    text-decoration: underline;
+}
+
+.btn-get-directions {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 20px;
+    background: rgba(255,255,255,0.60);
+    backdrop-filter: blur(20px);
+    color: #000000;
+    border-radius: 32px;
+    box-shadow: 0 8px 32px 0 rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.btn-get-directions:hover {
+    background: rgba(82,108,55,1);
+    color:#ffffff;
+    transform: translateY(-3px);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .navbar .container-fluid {
+        display: flex;
+        position: relative;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navbar-collapse {
+        width: auto;
+    }
+
+    #hero {
+        height: 60vh;
+        padding-top: 8px;
+    }
+
+    .hero-img-wrapper img {
+        object-fit: cover;
+        object-position: center center;
+    }
+
+    .hero-content {
+        width: 90%;
+    }
+
+    .hero-logo {
+        width: 200px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-overlay {
+        height: 100%;
+    }
+
+    #tradition h4,
+    #tradition p {
+        max-width: 45%;
+    }
+
+    #tradition h4 {
+        font-size: 1.5rem;
+        top: 5%;
+    }
+
+    #tradition p {
+        top: 30%;
+    }
+
+    .location-grid .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin-top: 108px;
+        margin-bottom: 108px;
+    }
+}
