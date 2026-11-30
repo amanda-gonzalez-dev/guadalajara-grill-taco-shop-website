@@ -110,8 +110,9 @@ p {
 }
 
 #hero .hero-content h1 {
-    font-size: 3.5rem;
-    font-family: "Oswald", sans-serif;
+    font-size: 3.5rem !important;
+    font-family: "Oswald", sans-serif !important;
+    color: #FFFFFF !important;
     font-optical-sizing: auto;
     font-weight: 600;
     font-style: normal;
