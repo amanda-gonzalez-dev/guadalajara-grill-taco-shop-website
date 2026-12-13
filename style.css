@@ -673,20 +673,24 @@ p {
     border:none;
 }
 
+.view-hours:hover {
+    background-color: #710f16;
+}
+
 .btn-get-directions {
     display: inline-block;
     text-decoration: none;
     padding: 10px 20px;
-    background: rgba(255,255,255,0.60);
+    background: #ec0213;
     backdrop-filter: blur(20px);
-    color: #000000;
+    color: #FFFFFF;
     border-radius: 32px;
     box-shadow: 0 8px 32px 0 rgba(0,0,0,0.2);
     transition: all 0.3s ease;
 }
 
 .btn-get-directions:hover {
-    background: rgba(82,108,55,1);
+    background: #710f16;
     color:#ffffff;
     transform: translateY(-3px);
 }
