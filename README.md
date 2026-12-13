@@ -5,5 +5,8 @@
 ### Guadalajara Grill Taco Shop
 
 #### Amanda Gonzalez
+#### 12/12/2026
 
-I am building a website for the restaurant Guadalajara Grill Taco Shop. The technologies I plan to use are HTML, CSS, and Bootstrap.
+Website for the restaurant Guadalajara Grill Taco Shop on 600 S Lovers Lane in Visalia, CA. The technologies I used are HTML, CSS, and Bootstrap.
+The key features of the website is a responsive design, a mobile menu, and a location map of the restaurant.
+
