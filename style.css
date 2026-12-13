@@ -173,7 +173,7 @@ p {
     display: flex;
     flex-direction: column;
     width: 100%;
-    height: 480px;
+    min-height: 480px;
     text-align: center;
     background-color: #f5dac1;
     overflow: hidden;
